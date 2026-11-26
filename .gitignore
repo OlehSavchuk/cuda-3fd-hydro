@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+hydro3fd
+test_physics
+*.o
+*.a
+*.so
+*.dylib
+
+# Simulation outputs
+output/
+*.csv
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
