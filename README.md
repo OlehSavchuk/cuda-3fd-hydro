@@ -1,5 +1,7 @@
 # CUDA 3-Fluid Relativistic Hydrodynamics (`cuda-3fd-hydro`)
 
+> **Note:** This codebase was built by **Antigravity**. While it includes an automated verification suite for basic conservation and numerical checks, thorough independent physics validation, GPU benchmarking, and further testing are needed before using it for research production. **Community input, bug reports, pull requests, and refinements are very welcome!**
+
 A modular **3+1D Relativistic Three-Fluid Hydrodynamics (3FD)** solver written in **CUDA C++17**, designed to simulate heavy-ion collisions across five orders of magnitude in collision energy — from **FRIB** and **HADES** through **GSI/FAIR** and **RHIC** up to the **LHC**.
 
 The codebase compiles natively for **NVIDIA GPUs** (`nvcc`) and includes a zero-dependency **CPU fallback** (`clang++`/`g++`) so the exact same physics kernels can be tested on CPU-only machines (such as macOS).
